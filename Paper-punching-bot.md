@@ -1,4 +1,8 @@
 [AC powered pneumatic punching machine](https://youtu.be/BOdjSU34xQQ)
+# Need statment
+In office a number of  paper are used because of high number of papers the owner  wishes to go for a automatic paper punching machine so that paper can be collected in a file.
+# Problem defination
+ 
 # Applications and ideas
 ## Applications
 1. Can automatically punch holes for office papers
