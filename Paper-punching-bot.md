@@ -1,3 +1,4 @@
+[AC powered pneumatic punching machine](https://youtu.be/BOdjSU34xQQ)
 # Applications and ideas
 ## Applications
 1. Can automatically punch holes for office papers
