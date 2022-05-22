@@ -1,6 +1,19 @@
 # Automatic punching machine
 # patient information
- 
+| Sl No | Components             |                      | Mechanism                                           |
+|-------|------------------------|----------------------|-----------------------------------------------------|
+|       | Electronics            | Mechanical           |                                                     |
+| 1     | Paper Punching Machine |                      | Machine which punches the paper                     |
+| 2     | Arduino uno            | Acrylic Sheet        | Arduino is microcontroller which can be programmed  |
+| 3     | Ultra-Sonic Sensor     | Hinges Metallic rods | To detect paper                                     |
+| 4     | IR(Infra red) Sensor   | Metallic Plate       | To sense the paper                                  |
+| 5     | Breadboard             |                      | To make the connections                             |
+| 6     | Springs                |                      | To push the paper punching machine                  |
+| 7     | DC Motor               |                      | It rotates to push and pull the machine             |
+| 8     | Gears                  | Metallic disc        | It rotates to push and pull the machine             |
+                                                                                                          
+                                                                                                          
+                                                                                                       
 
 
 
