@@ -46,7 +46,7 @@ Design a fully automatic punching machine which is able to do punch 2 pages accu
 | 5.    | 30*30 cm should be base dimensions             |
 | 6.    | it should be safe while using                  |
 ### Problem definition version 1.2
-Design a fully automatic punching machine which is able to do punch 2 pages accurate and safely , it should be portable and user-friendly. machine must not exceed 30*30 cm , hole should be of size 6-8mm ,distance between two holes must be 80mm and it making cost should not exceed Rs 2500.
+Design a fully automatic punching machine which is able to do punch 2 pages accurate and safely , it should be portable and user-friendly. Machine must not exceed 30*30*60 cm dimensions , hole should be of size 6-8mm ,distance between two holes must be 80mm and it making cost should not exceed Rs 2500.
 ##  Establish Functions
 | S.L  No |         Functions                        |
 |---------|------------------------------------------|
@@ -58,4 +58,6 @@ Design a fully automatic punching machine which is able to do punch 2 pages accu
 | 6       | Hold the paper                           |
 
 ### Problem definition version 1.3
+Design a fully automatic punching machine which is able to do punch 2 pages accurate and safely , it should be portable and user-friendly. Machine must not exceed 30*30*60 cm dimensions , hole should be of size 6-8mm ,distance between two holes must be 80mm and it making cost should not exceed Rs 2500.
+Machine should detect the paper , punch it and after completion it should indicate and if paper is not inserted properly it should indicate.  
 
