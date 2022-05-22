@@ -28,7 +28,7 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 ## Identifying clintes objective
 | Sl no | Objectives                         |  
 |-------|------------------------------------|
-| 01    | Machine should be semi-automatic   |   
+| 01    | Machine should be automatic        |   
 | 02    | Machine should be portable         |         
 | 03    | Machine should be user friendly    |        
 | 04    | Machine should have safety feature |         
