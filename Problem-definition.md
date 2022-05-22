@@ -34,7 +34,7 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 | 04    | Machine should have safety feature |         
 | 05    | Machine shouldn't make noise       |    
 ### Problem definition version 1.1
-design a fully automatic punching machine which is able to do punch 2 pages accurate and safely , it should be portable and user-friendly.
+Design a fully automatic punching machine which is able to do punch 2 pages accurate and safely , it should be portable and user-friendly.
 
 ##   Identify constraints
 | sl.no | constraints                                    |
@@ -46,7 +46,7 @@ design a fully automatic punching machine which is able to do punch 2 pages accu
 | 5.    | 30*30 cm should be base dimensions             |
 | 6.    | it should be safe while using                  |
 ### Problem definition version 1.2
-design a fully automatic punching machine which is able to do punch 2 pages accurate and safely , it should be portable and user-friendly.
+Design a fully automatic punching machine which is able to do punch 2 pages accurate and safely , it should be portable and user-friendly. machine must not exceed 30*30 cm , hole should be of size 6-8mm ,distance between two holes must be 80mm and it making cost should not exceed Rs 2500.
 ##  Establish Functions
 | S.L  No |         Functions                        |
 |---------|------------------------------------------|
