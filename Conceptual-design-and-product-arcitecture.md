@@ -1,0 +1,19 @@
+# Establishing Functions
+| Sl,no | Functions                                |
+|-------|------------------------------------------|
+| 1     | Punching hole                            |
+| 2     | Accurate and clean puch holes            |
+| 3     | Take less time                           |
+| 4     | Make less noise                          |
+| 5     | Must be fully automatic                  |
+| 6     | Make it  portable                        |
+| 7     | Punch hole safely                        |
+| 8     | Distance between  2 holes should be even |
+| 9     | Width of the hole should be standard     |
+| 10    | Sense the presence of paper              |
+| 11    | Light in weight                          |
+| 12    | Not be too bulky                         |
+| 13    | One punch at one time                    |
+| 14    | Waste should be collected in a container |
+# Function tree
+C:\Users\KUMAR\Downloads\eng expo tree.docx
