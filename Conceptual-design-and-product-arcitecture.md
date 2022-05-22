@@ -17,4 +17,6 @@
 | 14    | Waste should be collected in a container |
 # Function tree
 ![Screenshot (23)](https://user-images.githubusercontent.com/105189372/169682409-7a5a77c3-f61d-4536-bcf7-6003165fe55e.png)
+# Fuctional clusturing 
+ 
 
