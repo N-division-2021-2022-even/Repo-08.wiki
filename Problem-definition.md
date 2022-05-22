@@ -34,6 +34,7 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 | 04    | Machine should have safety feature |         
 | 05    | Machine shouldn't make noise       |    
 ### Problem defination version 1.1
+design a fully automatic punching machine which is able to do punch 2 pages accurate and safely , it should be portable and user-friendly.
 
 ##   Identify constraints
 | sl.no | constraints                                    |
