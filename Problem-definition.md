@@ -34,6 +34,7 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 | 04    | Machine should have safety feature |         
 | 05    | Machine shouldn't make noise       |    
 ### Problem defination version 1.1
+
 ##   Identify constraints
 | sl.no | constraints                                    |
 |-------|------------------------------------------------|
@@ -45,6 +46,14 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 | 6.    | it should be safe while using                  |
 ### Problrm defination version 1.2
 ##  Establish Functions
+| S.L  No |         Functions                        |
+|---------|------------------------------------------|
+| 1       | To puch the hole                         |
+| 2       | Punching is done safely and neatly       |
+| 3       | Detect the presence of paper             |
+| 4       | Indicatte that the process has been done |
+| 5       | Detect the paper                         |
+| 6       | Hold the paper                           |
 
 ### Problem defination version 1.3
 
