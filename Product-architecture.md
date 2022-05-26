@@ -42,3 +42,29 @@
 |            | Portability           | 0               |  due to heavy gears it is heavy                                  |
 |            | Use of Standard Parts | 8               | all the gears used are standard                                  |
 |            | Cost                  | 14              | due to less number of parts it is  cost effective                |
+# Subsystem list
+| Sl. no. | Subsystem           |
+|---------|---------------------|
+| 1.      | Paper handling unit |
+| 2.      | Punching unit       |
+| 3.      | Interphase unit     |
+
+# Interaction details
+
+| Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 |
+|-------------|-------------|-------------|-------------|
+| Spatial     |             |             |             |
+| Data        |    y        |    y        |    y        |
+| Material    | y           | y           | y           |
+
+| Subsystem 2 | Subsystem 1 | Subsystem 2 | Subsystem 3 |
+|-------------|-------------|-------------|-------------|
+| Spatial     |             |             |             |
+| Data        | y           |             | y           |
+| Material    | y           |             | y           |
+
+| Subsystem 3 | Subsystem 1 | subsystem 2 |  subsystem 3 |
+|-------------|-------------|-------------|--------------|
+| Spatial     |             |             |              |
+| Data        | NA          | y           |              |
+| Material    | y           | y           |              |
